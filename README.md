@@ -61,8 +61,9 @@ Bulk movement supports chests/double chests, barrels, shulker boxes, hoppers, di
 Furnace/smoker/blast and brewing inventories only bulk-extend matching stacks in permitted slots
 already accepted by vanilla; throughput there can be lower when each native item is consumed before
 the extra transfer. Unknown special-sided inventories (for example crafters) retain native amounts,
-with shortened cooldowns only. Dropped-item pickup and minecart-initiated hopper transfers are not
-accelerated. A block hopper interacting with a minecart keeps native item amounts.
+with shortened cooldowns only. Minecart-initiated transfers are unchanged. Dropped-item pickup is not
+a supported speed target; shared cooldown changes can also affect pickups while a block hopper
+is transferring. A block hopper interacting with a minecart keeps native item amounts.
 
 ## Compatibility and testing
 
