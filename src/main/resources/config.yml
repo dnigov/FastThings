@@ -1,0 +1,10 @@
+# Independent multipliers: 1 = vanilla; 10 = ten times faster.
+# Decimals and slower speeds are supported. Allowed range: 0.1 to 100.
+# Durations round up to whole ticks (minimum 1 tick).
+speeds:
+  brewing: 1.0
+  smelting: 1.0
+  hopper: 1.0
+# Shorten/lengthen new fuel burns with smelting time to preserve fuel per item.
+# false: fuel burns at vanilla speed (fast smelting is more fuel-efficient).
+scale-fuel-with-smelting: true
