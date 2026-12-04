@@ -1,0 +1,16 @@
+name: FastThings
+version: '${version}'
+main: dev.dnigov.fastthings.FastThings
+api-version: '1.21.4'
+description: Independent brewing, smelting and hopper speeds. Requires Paper.
+author: dnigov
+commands:
+  fastthings:
+    description: Configure Fast Things speeds
+    aliases: [ft]
+    usage: /fastthings <info|reload|set>
+    permission: fastthings.admin
+permissions:
+  fastthings.admin:
+    description: Manage Fast Things speeds
+    default: op
